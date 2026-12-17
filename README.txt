@@ -17,4 +17,7 @@ A standalone 3D character viewer developed using C++ and Raylib.
 - Esc: Exit application
 
 ## Download
-Download the application from the Releases section. Extract the entire ZIP file before running ModelLoader.exe.
+
+[Download Raylib Model Viewer](https://github.com/DTDev207/Raylib-Model-Viewer/releases/latest)
+
+Extract the ZIP file and run ModelLoader.exe.
